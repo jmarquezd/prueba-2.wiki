@@ -11,7 +11,7 @@ El dataset generado, en formato csv, contiene un conjunto de alimentos en los qu
 # Descripción de los ficheros
 
 ## Documento PDF
-Contiene las respuestas a las preguntas presentadas en la práctica
+Contiene las respuestas a las preguntas presentadas en la práctica.
 
 ## Carpeta src con el código Python
 Contiene el código fuente del NutriScraper con el que se han obtenidos los datos para construir el dataset:
