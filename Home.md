@@ -1,8 +1,12 @@
+# Descripción del proyecto
+
+El presente web scraper recoge la composición nutricional de un conjunto de alimentos en base a la información recopilada de la web de la red BEDCA (Base de Datos Española de Composición de Alimentos).
+El dataset generado, en formato csv, contiene un conjunto de alimentos en los que se indica su nombre común y científico, y el contenido detallado en grasas, hidratos de carbono, vitaminas minerales y proximales.
+
 # Componentes del grupo
 
 * **Azucena González** - *azucenagm* 
 * **Jesús Márquez** - *jmarquez01*
-
 
 # Descripción de los ficheros
 
